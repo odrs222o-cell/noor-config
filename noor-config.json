@@ -14,7 +14,7 @@
     "tafsirOverrides": {}
   },
   "reciters": {
-    "add": [],
+    "add": ["اسم القارئ],
     "remove": [],
     "replace": []
   },
