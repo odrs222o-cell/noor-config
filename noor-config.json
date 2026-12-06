@@ -1,0 +1,35 @@
+{
+  "theme": {},
+  "cssVars": {},
+  "customCSS": "",
+  "ui": {
+    "hiddenViews": [],
+    "tabLabels": {},
+    "texts": {},
+    "html": {},
+    "banner": {}
+  },
+  "quran": {
+    "ayahTextOverrides": {},
+    "tafsirOverrides": {}
+  },
+  "reciters": {
+    "add": [],
+    "remove": [],
+    "replace": []
+  },
+  "qibla": {
+    "regionOffsets": []
+  },
+  "cities": {
+    "add": [],
+    "replace": []
+  },
+  "prayer": {},
+  "tasmee": {
+    "wordAliases": {},
+    "regexRules": [],
+    "muqattaatAliases": {}
+  },
+  "apis": {}
+}
