@@ -14,7 +14,13 @@
     "tafsirOverrides": {}
   },
   "reciters": {
-    "add": ["الشيخ محمد عجلون"],
+    "add": [
+  {
+    "id": "ayad",
+    "name": "الشيخ محمد العجال",
+    "hint": "تجربة إضافة اسم"
+  }
+],
     "remove": [],
     "replace": []
   },
