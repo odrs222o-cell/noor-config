@@ -14,14 +14,8 @@
     "tafsirOverrides": {}
   },
   "reciters": {
-    "add": [
-  {
-    "id": "ayad",
-    "name": "الشيخ محمد العجال",
-    "hint": "تجربة إضافة اسم"
-  }
-],
-    "remove": [],
+    "add": []
+      "remove": [],
     "replace": []
   },
   "qibla": {
